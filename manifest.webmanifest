@@ -1,0 +1,21 @@
+{
+  "name": "مُعلّم التربية الرياضية",
+  "short_name": "التربية الرياضية",
+  "description": "تحضير دروس التربية الرياضية وصفحات الإخراج بالرسومات والسجلات لمعلمي المعاهد الأزهرية",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#f4f6f1",
+  "theme_color": "#1e6b40",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
